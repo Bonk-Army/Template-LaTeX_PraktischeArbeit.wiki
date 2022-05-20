@@ -24,3 +24,30 @@ Unter [directories/glossary.tex](https://github.com/Bonk-Army/Template-LaTeX_Pra
 _Mein Glossar erscheint nicht 🙃_
 
 > In der [PaketeProjektarbeit.sty](https://github.com/Bonk-Army/Template-LaTeX_PraktischeArbeit/blob/master/config/PaketeProjektarbeit.sty) automake auf 'true' setzen
+
+# Literaturverzeichnis
+## Wo befinden sich die notwendigen Dateien?
+Unter [directories/bibliography.bib](https://github.com/Bonk-Army/Template-LaTeX_PraktischeArbeit/blob/master/directories/bibliography.bib)
+
+## Wie lege ich einen Eintrag an?
+```
+% Beispiel für Monografie
+@BOOK{<label-deiner-quelle>,
+	AUTHOR		= "<autor>",
+	TITLE		= "<titel>",
+	PUBLISHER	= "<verlag>",
+	YEAR		= <ausgabejahr>
+}
+% Je nach Wunsch können hier noch weitere Parameter angegeben werden 
+```
+## Wie zitiere ich im Text?
+
+```
+Lorem ipsum doloret sit amet \cite[<ggf. dein Kommentar dazu>]{<label-deiner-quelle>}
+```
+oder
+```
+Lorem ipsum doloret sit amet \autocite[<ggf. dein Kommentar dazu>]{<label-deiner-quelle>}
+```
+## Wie folge ich einem bestimmten Zitierstil?
+WIP
